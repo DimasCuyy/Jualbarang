@@ -1,0 +1,12 @@
+<resources>
+    <!-- Green Theme Night Mode -->
+    <color name="primaryGreen">#388E3C</color>         <!-- Hijau gelap -->
+    <color name="primaryDarkGreen">#1B5E20</color>     <!-- Hijau lebih gelap -->
+    <color name="primaryLightGreen">#66BB6A</color>    <!-- Hijau lembut tapi gelap -->
+    <color name="backgroundGreen">#2E7D32</color>      <!-- Background hijau gelap -->
+    <color name="textPrimary">#E8F5E9</color>          <!-- Teks terang -->
+    <color name="textSecondary">#A5D6A7</color>
+    <color name="cardBackground">#1B5E20</color>
+    <color name="dividerColor">#388E3C</color>
+    <color name="black">#000000</color>
+</resources>

@@ -1,0 +1,19 @@
+<resources>
+
+    <!-- ORANGE THEME -->
+    <color name="orangePrimary">#FF8A00</color>         <!-- Header -->
+    <color name="orangePrimaryDark">#E67600</color>     <!-- Status bar -->
+    <color name="orangeSecondary">#FF7A00</color>       <!-- Button, underline -->
+
+    <!-- TEXT COLORS -->
+    <color name="textPrimary">#000000</color>           <!-- Judul & teks -->
+    <color name="textSecondary">#7A7A7A</color>         <!-- Hint -->
+
+    <!-- CARD & BACKGROUND -->
+    <color name="cardBackground">#FFFFFF</color>        <!-- Card putih -->
+    <color name="mainBackground">#F2F2F2</color>        <!-- Background aplikasi -->
+
+    <!-- Divider -->
+    <color name="dividerColor">#CCCCCC</color>
+
+</resources>
